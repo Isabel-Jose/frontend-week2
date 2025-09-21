@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enhanced HTML5 page with lists, tables, media, and a fully validated form.">
+    <title>Enhanced HTML5 Form Practice</title>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Welcome to Enhanced HTML5 Practice</h1>
+        <p>This page demonstrates lists, tables, media, and a fully validated HTML5 form.</p>
+    </header>
+
+    <!-- Lists Section -->
+    <section id="lists">
+        <h2>Top Programming Languages</h2>
+        <ol>
+            <li>Python - easy for beginners and powerful for AI</li>
+            <li>JavaScript - essential for web development</li>
+            <li>Java - widely used in enterprise applications</li>
+            <li>Go - efficient for backend development</li>
+            <li>Rust - safe and fast systems programming</li>
+        </ol>
+
+        <h2>Recommended Tools for Developers</h2>
+        <ul>
+            <li>Visual Studio Code</li>
+            <li>Git & GitHub</li>
+            <li>Docker</li>
+            <li>Postman</li>
+            <li>Figma</li>
+        </ul>
+    </section>
+
+    <!-- Table Section -->
+    <section id="tables">
+        <h2>Course Pricing Table</h2>
+        <table border="1">
+            <caption>Compare our course plans</caption>
+            <thead>
+                <tr>
+                    <th>Plan</th>
+                    <th>Duration</th>
+                    <th>Price</th>
+                    <th>Features</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Starter</td>
+                    <td>1 month</td>
+                    <td>$29</td>
+                    <td>Basic HTML & Python</td>
+                </tr>
+                <tr>
+                    <td>Pro</td>
+                    <td>3 months</td>
+                    <td>$79</td>
+                    <td>Web Development + AI Intro</td>
+                </tr>
+                <tr>
+                    <td>Master</td>
+                    <td>6 months</td>
+                    <td>$149</td>
+                    <td>Full-stack + AI + Projects</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media">
+        <h2>Fun Tech Images</h2>
+        <figure>
+            <img src="stock-photo-html-programming-advanced-technology-web-concept-407095780.jpg" alt="Laptop with code editor open" width="300">
+            <figcaption>Coding vibes!</figcaption>
+        </figure>
+        <figure>
+            <img src="holly-tree-1030595_1280.jpg" alt="Small robot representing AI learning" width="300">
+            <figcaption>Holly tree</figcaption>
+        </figure>
+        <figure>
+            <img src="architecture-3215451_960_720.jpg" alt="Cup of coffee next to a laptop" width="300">
+            <figcaption>Architecture</figcaption>
+        </figure>
+    </section>
+
+    <!-- Form Section -->
+    <section id="contact-form">
+        <h2>Contact Us</h2>
+        <form action="#" method="post">
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <div>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g. Isabel Massango" 
+                        required pattern="[A-Za-z\s]{3,50}" title="Only letters and spaces, 3-50 characters">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. isabel@example.com" required
+                        title="Enter a valid email address">
+                </div>
+
+                <div>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+258 84 123 4567" 
+                        pattern="\+258\s\d{2}\s\d{3}\s\d{4}" title="Format: +258 XX XXX XXXX">
+                </div>
+            </fieldset>
+
+            <!-- Message Information -->
+            <fieldset>
+                <legend>Message</legend>
+
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Your subject here" 
+                        required minlength="5" maxlength="100" title="Subject must be 5-100 characters">
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." 
+                        required minlength="10" title="Message must be at least 10 characters"></textarea>
+                </div>
+
+                <div>
+                    <label for="reason">Reason for Contact:</label>
+                    <select id="reason" name="reason" required>
+                        <option value="" disabled selected>Select a reason</option>
+                        <option value="question">General Question</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="support">Support Request</option>
+                        <option value="collaboration">Collaboration Inquiry</option>
+                    </select>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    <label for="subscribe">Subscribe to our newsletter</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Isabel Tovela | <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">Accessibility Guidelines</a></p>
+    </footer>
+</body>
+</html>
